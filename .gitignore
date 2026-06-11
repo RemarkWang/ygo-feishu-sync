@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Vim swap files
+*.swp
+*.swo
+.*.swp
+.*.swo
+
+# OS
+.DS_Store
+
+# Local state files (don't share match history)
+.incremental_state.json
+.last_export_ts
+*.log
+
+# Exported data (personal match records)
+matches_export.json
+matches_export.csv
+对局_*.json
+对局_*.csv
+
+# Replay files
+*.yrp
+*.yrp3d
